@@ -1,0 +1,2 @@
+# Szpontai.github.io
+SzpontAI
